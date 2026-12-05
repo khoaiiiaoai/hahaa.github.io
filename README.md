@@ -1,1 +1,1 @@
-# hahaa.github.io
+staticrypt index.html -p "APPLEKHOI"
